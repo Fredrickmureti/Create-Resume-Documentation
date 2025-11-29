@@ -1,4 +1,5 @@
 # AI-Powered Career Platform - Technical Portfolio Documentation
+## [createresume.tech](https://createresume.tech)
 
 <div align="center">
 
@@ -1236,6 +1237,7 @@ For detailed implementation discussions or code reviews, please reach out throug
 - **GitHub**: Private
 - **Email**: fredrickmureti612@gmail.com
 - **LinkedIn**: [linkedin.com/in/FredrickMureti](https://linkedin.com/in/FredrickMureti)
+- **Website**:[mureti.dev](https://mureti.dev)
 
 ---
 
